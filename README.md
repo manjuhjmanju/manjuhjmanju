@@ -1,59 +1,66 @@
-# Hi, I'm Manjunath H J 👋
+<h1 align="center">Manjunath H J</h1>
 
-**Electronics & Communication Engineering student | VLSI • RTL Design • Physical Design**
+<p align="center">
+  Electronics & Communication Engineering | Digital VLSI | RTL-to-GDSII
+  <br/>
+  Alva's Institute of Engineering & Technology, Moodbidri · CGPA 8.01
+</p>
 
-I design digital hardware in Verilog HDL and take it all the way from RTL to GDSII. I am currently looking for an **internship in VLSI, RTL design, or physical design**.
-
-📍 Mangalore, Karnataka, India
-🎓 B.E. ECE at Alva's Institute of Engineering & Technology (CGPA 8.01)
-
----
-
-## 🔧 What I Work On
-
-- **RTL design and verification** with Verilog HDL, VHDL and SystemVerilog, with testbench-based verification
-- **RTL-to-GDSII flow:** logic synthesis, floorplanning, placement, clock tree synthesis, routing, STA
-- **CMOS schematic and layout design,** with DRC and LVS physical verification
-- **FPGA design** and digital logic design
-- **Protocols:** UART, AMBA (AHB, APB, AXI)
-
-## 🛠️ Tools and Languages
-
-![Verilog](https://img.shields.io/badge/Verilog_HDL-1F4E79?style=for-the-badge)
-![VHDL](https://img.shields.io/badge/VHDL-1F4E79?style=for-the-badge)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1F4E79?style=for-the-badge)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**EDA:** Cadence Virtuoso · Cadence Genus · Cadence Innovus · AMD Vivado · Intel Quartus Prime · ModelSim · Xilinx ISE
+<p align="center">
+  <a href="https://www.linkedin.com/in/manjunathhj">LinkedIn</a> ·
+  <a href="mailto:manjunatha.hj2004@gmail.com">Email</a> ·
+ <a href="https://drive.google.com/file/d/1QCmmDQkir0ZhjbP9Twxt0Sp6Y0I1oN8c/view?usp=sharing">Resume</a> ·
+  <a href="https://orcid.org/0009-0003-8774-8360">ORCID</a>
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## Summary
 
-| Project | What I built | Tools |
+Final-year ECE student focused on digital VLSI design. I design arithmetic circuits in Verilog HDL and implement them through the complete RTL-to-GDSII flow using both open-source (OpenLane, SkyWater 130nm) and industry tools (Cadence Genus, Innovus; 45nm). Seeking internship opportunities in **RTL design, physical design, or VLSI**.
+
+**Recognition:** Top 6 Finalist, National-Level VLSI Hackathon, JNNCE
+
+---
+
+## Projects
+
+| Project | Description | Flow / Technology |
 |---|---|---|
-| **32-bit Vedic Multiplier** *(ongoing)* | Urdhva Tiryagbhyam multiplier in Verilog with a Modified Carry Select Adder (RCA/BEC) for lower delay. Full 45nm RTL-to-GDSII flow with timing, area and power analysis. | Verilog, Vivado, Genus, Innovus |
-| **CMOS 90nm Layout Design** | PMOS-NMOS logic circuit, schematic to layout. DRC-clean and LVS-matched. | Cadence Virtuoso |
-| **Up/Down Counter, RTL to GDSII** | Synchronous counter verified with a testbench, then taken through synthesis, floorplanning, placement, CTS, routing and GDSII generation at 45nm. | Verilog, Vivado, Genus, Innovus |
+| [32-bit Vedic Multiplier](https://github.com/manjuhjmanju/32-bit-Vedic-Multiplier-MCSA) | Urdhva Tiryagbhyam multiplier with Modified Carry Select Adder (RCA/BEC) for reduced delay | Vivado, Genus, Innovus · 45nm |
+| [8x8 Vedic Multiplier](https://github.com/manjuhjmanju/vedic8x8-openlane) | RTL-to-GDSII implementation of an 8-bit Vedic multiplier | OpenLane · SkyWater 130nm |
+| [4x4 Vedic Multiplier](https://github.com/manjuhjmanju/RTL-to-GDSII-Vedic-Multiplier-SKY130) | RTL-to-GDSII with simulation in GTKWave and layout in Magic | OpenLane · SkyWater 130nm |
+| [Ripple Carry Adder](https://github.com/manjuhjmanju/Ripple-Carry-Adder-OpenLane) | 4-bit structural adder synthesized and routed to GDSII | OpenLane · SkyWater 130nm |
+| [2-to-1 Demultiplexer](https://github.com/manjuhjmanju/RTL-to-GDSII-Demultiplexer-Sky130) | Automated ASIC physical design, verified in KLayout | OpenLane · SkyWater 130nm |
+| Up/Down Counter | Synchronous counter taken through synthesis, floorplan, placement, CTS, routing, GDSII | Vivado, Genus, Innovus · 45nm |
+| CMOS Layout Design | PMOS/NMOS logic circuit with DRC-clean layout and LVS match | Cadence Virtuoso · 90nm |
 
 ---
 
-## 🏆 Highlights
+## Technical Skills
 
-- **Top 6 finalist,** national-level VLSI Hackathon at JNNCE
-- **CMOS Digital VLSI Design:** NPTEL / IIT Roorkee
-- **Hardware Description Languages for FPGA Design:** University of Colorado Boulder
-- **Digital Signal Processing:** EPFL, Switzerland
-- **Introduction to IoT and Embedded Systems:** UC Irvine
+| Category | Tools & Concepts |
+|---|---|
+| Hardware Description | Verilog HDL, SystemVerilog, VHDL |
+| Front-End & FPGA | AMD Vivado, Intel Quartus Prime, ModelSim, Xilinx ISE |
+| Synthesis & Physical Design | Cadence Genus, Cadence Innovus, OpenLane, Yosys, Magic, KLayout |
+| Physical Design Concepts | Floorplanning, Placement, CTS, Routing, STA, SDC, DRC, LVS |
+| Layout | Cadence Virtuoso |
+| Programming & Tools | C, Python, Linux, Git |
 
 ---
 
-## 📫 Let's Connect
+## Certifications
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manjunathhj)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manjunatha.hj2004@gmail.com)
+- CMOS Digital VLSI Design: NPTEL, IIT Roorkee (2026)
+- Hardware Description Languages for FPGA Design: University of Colorado Boulder (2026)
+- Digital Signal Processing 1: EPFL (2025)
+- Introduction to IoT and Embedded Systems: UC Irvine (2026)
 
-*Open to VLSI / RTL / Physical Design internships. Feel free to reach out!*
+---
+
+## Currently Working On
+
+- Dadda multiplier implementation and comparison against Vedic architecture
+- UART design with a SystemVerilog testbench
+- Learning UVM for design verification
