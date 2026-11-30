@@ -1,126 +1,162 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0b1f14,100:000000&height=140&section=header&text=MANJUNATH%20H%20J&fontSize=46&fontColor=00ff9c&fontAlignY=45&desc=DIGITAL%20VLSI%20%2F%20RTL-to-GDSII&descSize=16&descColor=9be7c4&descAlignY=72" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=240&section=header&text=Manjunath%20H%20J&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Digital%20VLSI%20%7C%20RTL-to-GDSII%20%7C%20Physical%20Design&descSize=20&descAlignY=60" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00FF9C&center=true&vCenter=true&width=760&lines=%24+make+synth+%26%26+make+floorplan+%26%26+make+route;%5BOK%5D+RTL+%E2%86%92+GDSII+flow+completed;%5BOK%5D+DRC+clean+%7C+LVS+matched;%24+status+%3D+OPEN_TO_INTERNSHIPS" alt="terminal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF4D8D&center=true&vCenter=true&width=760&lines=Final-Year+ECE+Student;Designing+Vedic+Multipliers+in+Verilog;RTL-to-GDSII+with+OpenLane+%26+Cadence;Seeking+VLSI+%2F+RTL+%2F+Physical+Design+Internships" alt="Typing animation" />
+
+<br/><br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manjunathhj)
+[![Gmail](https://img.shields.io/badge/Email-FF3D71?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manjunatha.hj2004@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-FF9F1C?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1QCmmDQkir0ZhjbP9Twxt0Sp6Y0I1oN8c/view?usp=sharing)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-8774-8360)
 
 </div>
 
----
+<br/>
 
-### `module manjunath_hj`
+<img src="https://img.shields.io/badge/-ABOUT%20ME-FF3D71?style=for-the-badge" />
 
-```verilog
-module manjunath_hj #(
-    parameter ROLE      = "Final-Year ECE Student",
-    parameter COLLEGE   = "Alva's Institute of Engineering & Technology",
-    parameter CGPA      = 8.01,
-    parameter FOCUS     = "Digital VLSI | RTL Design | Physical Design"
-)(
-    input  wire coffee,
-    input  wire opportunity,
-    output wire working_silicon
-);
+Final-year **Electronics & Communication Engineering** student at **Alva's Institute of Engineering & Technology** (CGPA 8.01).
+I design arithmetic circuits in Verilog and take them through the full RTL-to-GDSII flow using open-source (OpenLane, Sky130) and industry tools (Cadence Genus, Innovus).
 
-    // Core skills
-    // HDL      : Verilog, SystemVerilog, VHDL
-    // Flow     : Synthesis -> Floorplan -> Placement -> CTS -> Routing -> GDSII
-    // Tools    : Cadence Genus, Innovus, Virtuoso, OpenLane, Vivado
-    // Signoff  : STA, DRC, LVS
+🏆 **Top 6 Finalist**, National-Level VLSI Hackathon, JNNCE
+🎯 **Looking for:** VLSI / RTL Design / Physical Design internships
 
-    // Achievement
-    // Top 6 Finalist, National-Level VLSI Hackathon, JNNCE
+<br/>
 
-    assign working_silicon = coffee & opportunity;
-
-endmodule
-```
-
----
-
-### `$ ./pipeline --show`
-
-```text
- RTL (Verilog)
-      |
-      v
- Simulation ---> Synthesis ---> Floorplan ---> Placement
-                                                  |
-                                                  v
- DRC / LVS <--- GDSII <--- STA <--- Routing <--- CTS
-```
-
----
-
-### `$ ls projects/`
-
-| # | Project | Flow | Tech Node | Source |
-|---|---|---|---|---|
-| 01 | **32-bit Vedic Multiplier** (Modified CSLA: RCA + BEC) | Vivado → Genus → Innovus | 45nm | [`repo`](https://github.com/manjuhjmanju/32-bit-Vedic-Multiplier-MCSA) |
-| 02 | **8x8 Vedic Multiplier** | OpenLane | Sky130 | [`repo`](https://github.com/manjuhjmanju/vedic8x8-openlane) |
-| 03 | **4x4 Vedic Multiplier** | OpenLane, Magic, GTKWave | Sky130 | [`repo`](https://github.com/manjuhjmanju/RTL-to-GDSII-Vedic-Multiplier-SKY130) |
-| 04 | **Ripple Carry Adder** | OpenLane | Sky130 | [`repo`](https://github.com/manjuhjmanju/Ripple-Carry-Adder-OpenLane) |
-| 05 | **2-to-1 Demultiplexer** | OpenLane, KLayout | Sky130 | [`repo`](https://github.com/manjuhjmanju/RTL-to-GDSII-Demultiplexer-Sky130) |
-| 06 | **Up/Down Counter** | Vivado → Genus → Innovus | 45nm | `coming soon` |
-| 07 | **CMOS Layout** (DRC clean, LVS matched) | Cadence Virtuoso | 90nm | `coming soon` |
-
----
-
-### `$ cat toolchain.txt`
+<img src="https://img.shields.io/badge/-MY%20DESIGN%20FLOW-FF9F1C?style=for-the-badge" />
 
 <div align="center">
 
-![Verilog](https://img.shields.io/badge/Verilog-000000?style=for-the-badge&logoColor=00ff9c&labelColor=0b1f14&color=00ff9c)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Genus](https://img.shields.io/badge/Cadence_Genus-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Innovus](https://img.shields.io/badge/Cadence_Innovus-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Virtuoso](https://img.shields.io/badge/Cadence_Virtuoso-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![OpenLane](https://img.shields.io/badge/OpenLane-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Yosys](https://img.shields.io/badge/Yosys-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Magic](https://img.shields.io/badge/Magic-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![KLayout](https://img.shields.io/badge/KLayout-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Vivado](https://img.shields.io/badge/Vivado-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&labelColor=0b1f14&color=00ff9c)
+![RTL](https://img.shields.io/badge/RTL-FF3D71?style=for-the-badge)
+![Simulation](https://img.shields.io/badge/Simulation-FF9F1C?style=for-the-badge)
+![Synthesis](https://img.shields.io/badge/Synthesis-F4D35E?style=for-the-badge&labelColor=333)
+![Floorplan](https://img.shields.io/badge/Floorplan-2EC4B6?style=for-the-badge)
+![Placement](https://img.shields.io/badge/Placement-3A86FF?style=for-the-badge)
+![CTS](https://img.shields.io/badge/CTS-8338EC?style=for-the-badge)
+![Routing](https://img.shields.io/badge/Routing-FF006E?style=for-the-badge)
+![STA](https://img.shields.io/badge/STA-FB5607?style=for-the-badge)
+![GDSII](https://img.shields.io/badge/GDSII-06D6A0?style=for-the-badge)
+![DRC/LVS](https://img.shields.io/badge/DRC%20%2F%20LVS-118AB2?style=for-the-badge)
 
 </div>
 
----
+<br/>
 
-### `$ cat certifications.log`
+<img src="https://img.shields.io/badge/-FEATURED%20PROJECTS-3A86FF?style=for-the-badge" />
 
-```text
-[2026] CMOS Digital VLSI Design ................ NPTEL, IIT Roorkee
-[2026] HDL for FPGA Design ..................... University of Colorado Boulder
-[2026] IoT and Embedded Systems ................ UC Irvine
-[2025] Digital Signal Processing 1 ............. EPFL, Switzerland
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🟣 32-bit Vedic Multiplier</h3>
+      Urdhva Tiryagbhyam multiplier with Modified Carry Select Adder (RCA/BEC) for reduced delay.<br/><br/>
+      <img src="https://img.shields.io/badge/Verilog-3A86FF?style=flat-square" />
+      <img src="https://img.shields.io/badge/Genus-FF3D71?style=flat-square" />
+      <img src="https://img.shields.io/badge/Innovus-8338EC?style=flat-square" />
+      <img src="https://img.shields.io/badge/45nm-FF9F1C?style=flat-square" /><br/><br/>
+      <a href="https://github.com/manjuhjmanju/32-bit-Vedic-Multiplier-MCSA">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🟠 8x8 Vedic Multiplier</h3>
+      RTL-to-GDSII implementation of an 8-bit Vedic multiplier.<br/><br/>
+      <img src="https://img.shields.io/badge/Verilog-3A86FF?style=flat-square" />
+      <img src="https://img.shields.io/badge/OpenLane-06D6A0?style=flat-square" />
+      <img src="https://img.shields.io/badge/Sky130-FF9F1C?style=flat-square" /><br/><br/>
+      <a href="https://github.com/manjuhjmanju/vedic8x8-openlane">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🟢 4x4 Vedic Multiplier</h3>
+      RTL-to-GDSII with simulation in GTKWave and layout in Magic.<br/><br/>
+      <img src="https://img.shields.io/badge/Verilog-3A86FF?style=flat-square" />
+      <img src="https://img.shields.io/badge/OpenLane-06D6A0?style=flat-square" />
+      <img src="https://img.shields.io/badge/Magic-8338EC?style=flat-square" /><br/><br/>
+      <a href="https://github.com/manjuhjmanju/RTL-to-GDSII-Vedic-Multiplier-SKY130">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔵 Ripple Carry Adder</h3>
+      4-bit structural adder synthesized and routed down to GDSII.<br/><br/>
+      <img src="https://img.shields.io/badge/Verilog-3A86FF?style=flat-square" />
+      <img src="https://img.shields.io/badge/OpenLane-06D6A0?style=flat-square" />
+      <img src="https://img.shields.io/badge/Sky130-FF9F1C?style=flat-square" /><br/><br/>
+      <a href="https://github.com/manjuhjmanju/Ripple-Carry-Adder-OpenLane">View Repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔴 2-to-1 Demultiplexer</h3>
+      Automated ASIC physical design, verified in KLayout.<br/><br/>
+      <img src="https://img.shields.io/badge/Verilog-3A86FF?style=flat-square" />
+      <img src="https://img.shields.io/badge/OpenLane-06D6A0?style=flat-square" />
+      <img src="https://img.shields.io/badge/KLayout-FF006E?style=flat-square" /><br/><br/>
+      <a href="https://github.com/manjuhjmanju/RTL-to-GDSII-Demultiplexer-Sky130">View Repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🟡 Up/Down Counter and CMOS Layout</h3>
+      45nm counter through Genus and Innovus, plus a DRC-clean, LVS-matched 90nm CMOS layout in Virtuoso.<br/><br/>
+      <img src="https://img.shields.io/badge/Innovus-8338EC?style=flat-square" />
+      <img src="https://img.shields.io/badge/Virtuoso-FF3D71?style=flat-square" /><br/><br/>
+      <i>Repository coming soon</i>
+    </td>
+  </tr>
+</table>
 
----
+<br/>
 
-### `$ tail -f roadmap.log`
+<img src="https://img.shields.io/badge/-TECH%20STACK-8338EC?style=for-the-badge" />
 
-```text
-[ DONE ] RTL-to-GDSII on Sky130 (OpenLane)
-[ DONE ] RTL-to-GDSII on 45nm (Genus + Innovus)
-[ DONE ] CMOS layout, DRC clean, LVS matched
-[ WIP  ] 32-bit Vedic multiplier with Modified CSLA
-[ NEXT ] Dadda multiplier vs Vedic comparison
-[ NEXT ] UART with SystemVerilog testbench
-[ NEXT ] UVM for design verification
-```
+**Hardware Description**
 
----
+![Verilog](https://img.shields.io/badge/Verilog-3A86FF?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-8338EC?style=for-the-badge)
+![VHDL](https://img.shields.io/badge/VHDL-FF006E?style=for-the-badge)
 
-### `$ contact --open`
+**Synthesis and Physical Design**
 
-<div align="center">
+![Genus](https://img.shields.io/badge/Cadence_Genus-FF3D71?style=for-the-badge)
+![Innovus](https://img.shields.io/badge/Cadence_Innovus-8338EC?style=for-the-badge)
+![OpenLane](https://img.shields.io/badge/OpenLane-06D6A0?style=for-the-badge)
+![Yosys](https://img.shields.io/badge/Yosys-3A86FF?style=for-the-badge)
+![Magic](https://img.shields.io/badge/Magic-FB5607?style=for-the-badge)
+![KLayout](https://img.shields.io/badge/KLayout-FF9F1C?style=for-the-badge)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00ff9c&labelColor=0b1f14&color=00ff9c)](https://www.linkedin.com/in/manjunathhj)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=00ff9c&labelColor=0b1f14&color=00ff9c)](mailto:manjunatha.hj2004@gmail.com)
-[![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=googledrive&logoColor=00ff9c&labelColor=0b1f14&color=00ff9c)](https://drive.google.com/file/d/1QCmmDQkir0ZhjbP9Twxt0Sp6Y0I1oN8c/view?usp=sharing)
-[![ORCID](https://img.shields.io/badge/ORCID-000000?style=for-the-badge&logo=orcid&logoColor=00ff9c&labelColor=0b1f14&color=00ff9c)](https://orcid.org/0009-0003-8774-8360)
+**Layout, FPGA and Simulation**
 
-</div>
+![Virtuoso](https://img.shields.io/badge/Cadence_Virtuoso-FF3D71?style=for-the-badge)
+![Vivado](https://img.shields.io/badge/AMD_Vivado-E63946?style=for-the-badge)
+![Quartus](https://img.shields.io/badge/Intel_Quartus-0A66C2?style=for-the-badge)
+![ModelSim](https://img.shields.io/badge/ModelSim-2EC4B6?style=for-the-badge)
+![GTKWave](https://img.shields.io/badge/GTKWave-F4D35E?style=for-the-badge&labelColor=333)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:0b1f14,100:000000&height=60&section=footer" />
+**Concepts and Programming**
+
+![STA](https://img.shields.io/badge/STA-FF9F1C?style=for-the-badge)
+![DRC/LVS](https://img.shields.io/badge/DRC_%2F_LVS-06D6A0?style=for-the-badge)
+![CTS](https://img.shields.io/badge/CTS-8338EC?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<br/>
+
+<img src="https://img.shields.io/badge/-CERTIFICATIONS-06D6A0?style=for-the-badge" />
+
+| Course | Institution | Year |
+|---|---|---|
+| CMOS Digital VLSI Design | NPTEL, IIT Roorkee | 2026 |
+| Hardware Description Languages for FPGA Design | University of Colorado Boulder | 2026 |
+| Digital Signal Processing 1 | EPFL, Switzerland | 2025 |
+| Introduction to IoT and Embedded Systems | UC Irvine | 2026 |
+
+<br/>
+
+<img src="https://img.shields.io/badge/-CURRENTLY%20WORKING%20ON-FF006E?style=for-the-badge" />
+
+- [ ] Dadda multiplier and comparison against Vedic architecture
+- [ ] UART design with a SystemVerilog testbench
+- [ ] Learning UVM for design verification
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=120&section=footer" />
